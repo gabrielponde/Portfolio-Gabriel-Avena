@@ -9,31 +9,16 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@react-spring/three": "^10.0.3",
-    "@react-three/drei": "latest",
-    "@react-three/fiber": "9.0.4",
-    "@react-three/rapier": "latest",
-    "@studio-freight/lenis": "latest",
-    "@tailwindcss/postcss": "latest",
-    "@types/three": "latest",
-    "framer-motion": "^12.4.12",
-    "lucide-react": "^1.55.0",
     "next": "latest",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-icons": "latest",
-    "react-typed": "^2.0.12",
-    "three": "latest"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
-    "autoprefixer": "latest",
     "eslint": "latest",
     "eslint-config-next": "latest",
-    "postcss": "latest",
-    "tailwindcss": "latest",
     "typescript": "latest"
   }
 }

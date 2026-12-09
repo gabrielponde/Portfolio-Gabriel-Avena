@@ -1,48 +1,44 @@
-// app/layout.tsx
-// @ts-ignore: side-effect import of global CSS handled by Next.js
-import '../css/globals.css'
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import './globals.css';
+import type { Metadata } from 'next';
+import { Geist, Geist_Mono } from 'next/font/google';
+import { headline, site, summary } from '../data/content';
 
-const inter = Inter({ subsets: ['latin'] })
+const sans = Geist({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
+const mono = Geist_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' });
+
+const title = 'Gabriel Avena — Desenvolvedor Full Stack';
+const description = headline.pt;
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://portfolio-gabriel-avena.vercel.app'),
-  title: 'Gabriel Avena - Software Developer',
-  description: 'Confira meu portfólio e projetos.',
+  metadataBase: new URL(site.url),
+  title,
+  description,
+  alternates: { canonical: '/' },
+  authors: [{ name: site.name, url: site.url }],
   openGraph: {
     type: 'website',
     url: '/',
-    title: 'Gabriel Avena - Software Developer',
-    description: 'Confira meu portfólio e projetos.',
-    images: [
-      {
-        url: '/images/avena-banner.png',
-        width: 1200,
-        height: 630,
-        alt: 'Gabriel Avena - Banner',
-      },
-    ],
+    siteName: 'AVENA {CODE}',
+    locale: 'pt_BR',
+    title,
+    description: summary.pt,
+    images: [{ url: '/images/avena-banner.png', width: 1200, height: 630, alt: 'Gabriel Avena — Desenvolvedor Full Stack' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gabriel Avena - Software Developer',
-    description: 'Confira meu portfólio e projetos.',
+    title,
+    description,
     images: ['/images/avena-banner.png'],
   },
   verification: {
-    google: '73wdnYkdqQZl46BmV50CR8ijT5iyo4WCB0t0RMUbj4o'
+    google: '73wdnYkdqQZl46BmV50CR8ijT5iyo4WCB0t0RMUbj4o',
   },
-}
+};
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="pt-BR">
-      <body className={inter.className}>{children}</body>
+    <html lang="pt-BR" className={`${sans.variable} ${mono.variable}`}>
+      <body>{children}</body>
     </html>
-  )
+  );
 }
