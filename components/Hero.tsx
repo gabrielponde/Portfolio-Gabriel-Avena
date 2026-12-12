@@ -1,4 +1,4 @@
-import { heroSummary, site, ui, type Lang } from '../data/content';
+import { freelance, heroSummary, site, ui, type Lang } from '../data/content';
 
 export default function Hero({ lang }: { lang: Lang }) {
   return (
@@ -14,7 +14,10 @@ export default function Hero({ lang }: { lang: Lang }) {
       <div className="hero-foot">
         <p className="hero-summary">{heroSummary[lang]}</p>
         <div className="cta">
-          <a className="btn btn-primary" href={site.resume} download="Curriculo_Gabriel_Avena.pdf">
+          <a className="btn btn-primary" href={`mailto:${site.email}?subject=${encodeURIComponent(freelance.subject[lang])}`}>
+            {freelance.cta[lang]} <span aria-hidden="true">→</span>
+          </a>
+          <a className="btn" href={site.resume[lang].href} download={site.resume[lang].filename}>
             {ui.cta.resume[lang]} <span aria-hidden="true">↓</span>
           </a>
           <a className="btn" href={site.linkedin} target="_blank" rel="noopener noreferrer">{ui.cta.linkedin[lang]} <span aria-hidden="true">↗</span></a>

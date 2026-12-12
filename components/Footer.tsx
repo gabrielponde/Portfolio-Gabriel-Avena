@@ -1,4 +1,4 @@
-import { site, ui, type Lang } from '../data/content';
+import { freelance, site, ui, type Lang } from '../data/content';
 import Section from './Section';
 
 export function Contact({ lang }: { lang: Lang }) {
@@ -11,6 +11,13 @@ export function Contact({ lang }: { lang: Lang }) {
   ];
   return (
       <Section id="contact" index="05" title={ui.sections.contact[lang]}>
+        <div className="freelance">
+          <h3>{freelance.heading[lang]}</h3>
+          <p>{freelance.text[lang]}</p>
+          <a className="btn btn-primary" href={`mailto:${site.email}?subject=${encodeURIComponent(freelance.subject[lang])}`}>
+            {freelance.cta[lang]} <span aria-hidden="true">→</span>
+          </a>
+        </div>
         <dl className="deflist">
           {rows.map(([label, text, href]) => (
             <div key={label} className="deflist-row">

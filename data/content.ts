@@ -42,7 +42,10 @@ export const site = {
   github: 'https://github.com/gabrielponde',
   instagram: 'https://www.instagram.com/avenacode/',
   instagramHandle: '@avenacode',
-  resume: '/curriculo/Curriculo_Gabriel_Avena.pdf',
+  resume: {
+    pt: { href: '/curriculo/Curriculo_Gabriel_Avena.pdf', filename: 'Curriculo_Gabriel_Avena.pdf' },
+    en: { href: '/curriculo/Resume_Gabriel_Avena.pdf', filename: 'Resume_Gabriel_Avena.pdf' },
+  },
 };
 
 export const headline: L = {
@@ -58,6 +61,41 @@ export const summary: L = {
 export const heroSummary: L = {
   pt: 'Full Stack no ecossistema TypeScript e PostgreSQL. Construo e opero plataformas SaaS B2B em produção, com foco em multi-tenancy, segurança, processamento assíncrono e infraestrutura em nuvem.',
   en: 'Full Stack developer in the TypeScript and PostgreSQL ecosystem. I build and operate production B2B SaaS platforms, focused on multi-tenancy, security, async processing and cloud infrastructure.',
+};
+
+export const seo = {
+  title: 'Gabriel Avena — Desenvolvedor Full Stack Freelancer | Sites, Sistemas e SaaS',
+  description:
+    'Desenvolvedor Full Stack freelancer em Florianópolis (atendo todo o Brasil, remoto). Crio sites, landing pages, sistemas web e plataformas SaaS com React, Next.js, Node.js e PostgreSQL. Peça um orçamento.',
+  keywords: [
+    'desenvolvedor full stack freelancer',
+    'freelancer desenvolvedor web',
+    'desenvolvedor Next.js freelancer',
+    'desenvolvedor React freelancer',
+    'criação de sites profissionais',
+    'desenvolvimento de sistemas web',
+    'desenvolvimento SaaS',
+    'landing page de alta conversão',
+    'site para psicólogo',
+    'desenvolvedor web Florianópolis',
+    'Gabriel Avena',
+  ],
+  services: [
+    'Sites e landing pages de alta conversão',
+    'Sistemas web sob medida e SaaS',
+    'APIs, integrações e automações (WhatsApp, pagamentos, webhooks)',
+    'Sites para profissionais de saúde e psicologia',
+  ],
+};
+
+export const freelance = {
+  heading: { pt: 'Disponível para projetos freelance', en: 'Available for freelance projects' },
+  text: {
+    pt: 'Sites e landing pages de alta conversão, sistemas web sob medida, integrações (WhatsApp, pagamentos, APIs) e plataformas SaaS. Atendimento remoto para todo o Brasil.',
+    en: 'High-conversion websites and landing pages, custom web systems, integrations (WhatsApp, payments, APIs) and SaaS platforms. Remote work worldwide.',
+  },
+  cta: { pt: 'Solicitar orçamento', en: 'Request a quote' },
+  subject: { pt: 'Orçamento de projeto freelance', en: 'Freelance project quote' },
 };
 
 export const ui = {
@@ -371,6 +409,10 @@ export const education: EducationItem[] = [
 export const certifications: string[] = [
   'AIOps Xperience (Full Cycle)',
   'Imersão Dev Back-End com Google Gemini (Alura)',
+  'AWS Academy Cloud Foundations',
+  'AWS Academy Cloud Architecting',
+  'AWS Academy Cloud Developing',
+  'AWS Academy Cloud Security Foundations',
   'Cisco Networking Academy (Networking & OS Basics)',
   'Fundamentos de Design UX/UI (Cubos Academy)',
 ];
